@@ -1,0 +1,5 @@
+# Store and check out every text file with LF endings, on every OS, so Unity's
+# .meta, .asmdef and .json files never churn between Windows and macOS/Linux.
+* text=auto eol=lf
+
+*.png binary

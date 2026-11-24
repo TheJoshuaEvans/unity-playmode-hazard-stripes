@@ -1,0 +1,27 @@
+{
+  "name": "com.thejoshuaevans.playmode-hazard-stripes",
+  "displayName": "Play Mode Hazard Stripes",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "description": "Covers the Editor's windows with translucent yellow and black hazard stripes while Play Mode is active.",
+  "keywords": [
+    "editor",
+    "play mode",
+    "playmode",
+    "tint",
+    "hazard",
+    "stripes"
+  ],
+  "author": {
+    "name": "Joshua Evans",
+    "url": "https://thejoshuaevans.com"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://github.com/TheJoshuaEvans/unity-playmode-hazard-stripes#readme",
+  "changelogUrl": "https://github.com/TheJoshuaEvans/unity-playmode-hazard-stripes/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/TheJoshuaEvans/unity-playmode-hazard-stripes/blob/main/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheJoshuaEvans/unity-playmode-hazard-stripes.git"
+  }
+}

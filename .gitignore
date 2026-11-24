@@ -1,0 +1,10 @@
+# IDE and OS files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+.DS_Store
+Thumbs.db
